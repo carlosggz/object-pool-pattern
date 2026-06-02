@@ -1,6 +1,6 @@
 # Object pool implementation
 
-Custom object pool implementation with a max capacity of 10 objects. 
+Custom object pool implementation with a max capacity. 
 
 The pool allows for efficient reuse of objects, reducing the overhead of creating 
 and destroying them frequently. The implementation includes methods for 
