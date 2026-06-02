@@ -6,6 +6,11 @@ plugins {
 group = 'org.example'
 version = '1.0-SNAPSHOT'
 
+ext {
+    resilience4jVersion = '2.4.0'
+    mockitoVersion = '5.+'
+}
+
 java {
     version = JavaVersion.VERSION_25
 }
@@ -19,10 +24,12 @@ dependencies {
     implementation 'org.slf4j:slf4j-api:2.0.9'
     runtimeOnly 'org.slf4j:slf4j-log4j12:2.0.9'
     runtimeOnly 'log4j:log4j:1.2.17'
+    implementation "io.github.resilience4j:resilience4j-retry:${resilience4jVersion}"
 
     testImplementation platform('org.junit:junit-bom:6.0.0')
     testImplementation 'org.junit.jupiter:junit-jupiter'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+    testImplementation "org.mockito:mockito-core:${mockitoVersion}"
 }
 
 test {
